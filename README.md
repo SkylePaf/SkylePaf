@@ -1,16 +1,23 @@
-## Hi there 👋
+### Hey, I'm Skyle
 
-<!--
-**SkylePaf/SkylePaf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+French indie dev · 19 · BSc Computer Science
 
-Here are some ideas to get you started:
+Self-taught since 16 — I build things from scratch and figure out the rest along the way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+**Languages & tools I actually use**
+
+`GDScript` `JavaScript` `C` `Lua` `Python` `HTML/CSS` `BASH`
+`Godot` `Audacity` `Capcut` `Electron` `Aseprite` `Linux` `Arch`
+
+---
+
+**What I'm building**
+
+◆ A 2D platformer in Godot — custom physics, 3 biomes, full sound design  
+◆ More projects recovering from a dead drive...
+
+---
+
+*I do the code, the art, the sound, and the game design. Solo.*
