@@ -8,7 +8,7 @@ Self-taught since 16 — I build things from scratch and figure out the rest alo
 
 **Languages & tools I actually use**
 
-`GDScript` `JavaScript` `C` `Lua` `Python` `HTML/CSS` `BASH`
+`GDScript` `JavaScript` `CFG` `C` `Lua` `Python` `HTML/CSS` `BASH`
 `Godot` `Audacity` `Capcut` `VSCodium` `Electron` `Aseprite` `Linux` `Arch`
 
 ---
